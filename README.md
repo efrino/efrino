@@ -110,16 +110,6 @@ domain:      [PPIC, MRP, BOM, Production scheduling, Stock rolling, Inventory]
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚚 <a href="https://github.com/efrino/my_armada">My Armada: Warehouse Scan Operations</a></h3>
-      <p>Internal operations app for warehouse scanning: camera or manual barcode scan-in, scan-out and stock-taking, scan history, area management, and role-based permissions with in-app user management.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Barcode_Scanner-30363D?style=flat-square" alt="Barcode Scanner" />
-        <img src="https://img.shields.io/badge/REST_API-30363D?style=flat-square" alt="REST API" />
-      </p>
-      <sub>🕒 Updated Sep 2026 · ⭐ 1</sub>
-    </td>
-    <td width="50%" valign="top">
       <h3>📥 <a href="https://github.com/efrino/scan_gr">Scan GR: Offline-Ready Receiving Scanner</a></h3>
       <p>Barcode scanning app for goods receiving. Scans are queued locally when the network drops and synced later, with login, scan history and a lightweight drawer navigation.</p>
       <p>
@@ -128,6 +118,16 @@ domain:      [PPIC, MRP, BOM, Production scheduling, Stock rolling, Inventory]
         <img src="https://img.shields.io/badge/Offline_Queue-30363D?style=flat-square" alt="Offline Queue" />
       </p>
       <sub>🕒 Updated Oct 2026 · 🔨 24 commits</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚚 <a href="https://github.com/efrino/my_armada">My Armada: Warehouse Scan Operations</a></h3>
+      <p>Internal operations app for warehouse scanning: camera or manual barcode scan-in, scan-out and stock-taking, scan history, area management, and role-based permissions with in-app user management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Barcode_Scanner-30363D?style=flat-square" alt="Barcode Scanner" />
+        <img src="https://img.shields.io/badge/REST_API-30363D?style=flat-square" alt="REST API" />
+      </p>
+      <sub>🕒 Updated Sep 2026 · ⭐ 1</sub>
     </td>
   </tr>
 </table>
@@ -140,8 +140,8 @@ domain:      [PPIC, MRP, BOM, Production scheduling, Stock rolling, Inventory]
 |---|---|---|---|
 | [admin-asto](https://github.com/efrino/admin-asto) | Admin console for the Meca Learning app: users, modules, quizzes, error codes, activity logs, Excel bulk import. React + Supabase. | React · Vite · Tailwind CSS · Supabase · Excel Import | Sep 2026 |
 | [backend-growsmart](https://github.com/efrino/backend-growsmart) | 2 Backend for GrowSmart | Jupyter Notebook | Jun 2025 |
-| [rest_maj1](https://github.com/efrino/rest_maj1) | REST backend for manufacturing operations: inventory, Andon, kanban, maintenance, forecasting and SAP integration endpoints. CodeIgniter + JWT + MySQL. | PHP · CodeIgniter · MySQL · JWT · SAP | Nov 2025 |
 | [kokosan](https://github.com/efrino/kokosan) | Kokosan: Flutter mobile app, final project for Mobile Programming at Politeknik Negeri Semarang. | Flutter · Dart | Jan 2024 |
+| [rest_maj1](https://github.com/efrino/rest_maj1) | REST backend for manufacturing operations: inventory, Andon, kanban, maintenance, forecasting and SAP integration endpoints. CodeIgniter + JWT + MySQL. | PHP · CodeIgniter · MySQL · JWT · SAP | Nov 2025 |
 | [intermediate-dicoding](https://github.com/efrino/intermediate-dicoding) | Submission project for class of Web Development Intermediate in Dicoding platform | JavaScript | Jun 2025 |
 | [ordo_app](https://github.com/efrino/ordo_app) | ORDO Mobile: property agent app UI built with Flutter and BLoC. | Flutter · BLoC | May 2026 |
 | [hapi-backend](https://github.com/efrino/hapi-backend) | Capstone project REST API (Hapi) with API documentation, consumed by the front-end team. | Node.js · Hapi | Jun 2025 |
@@ -149,7 +149,7 @@ domain:      [PPIC, MRP, BOM, Production scheduling, Stock rolling, Inventory]
 
 </details>
 
-<sub>🤖 Ranked automatically by <a href="scripts/featured_projects.py">activity, code and documentation score</a> · last updated 23 Nov 2026</sub>
+<sub>🤖 Ranked automatically by <a href="scripts/featured_projects.py">activity, code and documentation score</a> · last updated 30 Nov 2026</sub>
 <!-- FEATURED-PROJECTS:END -->
 
 ### 🔒 Internal & Private Work
